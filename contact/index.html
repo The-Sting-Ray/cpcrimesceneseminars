@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — CP CRIME SCENE CONSULTING &amp; SEMINARS</title>
+  <meta name="description" content="Contact CP Crime Scene Consulting &amp; Seminars for program information, training customization, or pricing.">
+  <link rel="icon" href="/assets/img/shared/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600&family=Jost:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="phone" href="tel:+13147800863">☎ (314) 780-0863</a>
+      <a class="logo" href="/"><img src="/assets/img/shared/fingerprint_logo.png" alt="CP Crime Scene Consulting &amp; Seminars"></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/courses/">Courses</a>
+        <a href="/bios/">Our Team</a>
+        <a href="/contact/" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title" style="margin-top:80px">Contact</h1>
+
+    <div class="contact-grid">
+      <div>
+        <h2 class="serif">Contact us for more info!</h2>
+        <p>All Classes and Seminars are POST approved. If you need further information relative to programs provided, training customization, or pricing, call, email, or enter information below and we will contact you as soon as possible!</p>
+
+        <!--
+          FORM SETUP: create a free form at https://formspree.io (sign up with the business email),
+          then replace YOUR_FORM_ID below with the ID it gives you (e.g. "xyzabcd").
+          Until then, submitting opens the visitor's email app addressed to cpcrimescene@gmail.com.
+        -->
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-field">
+            <label for="org">Organization <span>(required)</span></label>
+            <textarea id="org" name="organization" rows="2" required></textarea>
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address <span>(required)</span></label>
+            <input id="email" type="email" name="email" required>
+          </div>
+          <div class="form-field">
+            <label for="subject">Subject <span>(required)</span></label>
+            <input id="subject" type="text" name="_subject" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Message <span>(required)</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button class="btn" type="submit">Submit</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <aside class="contact-box">
+        <p class="label">☎ Contact</p>
+        <p>Clay Peeler</p>
+        <p><a href="mailto:cpcrimescene@gmail.com">cpcrimescene@gmail.com</a></p>
+        <p><a href="tel:+13147800863">(314) 780-0863</a></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>CP Crime Scene Consulting &amp; Seminars · <a href="tel:+13147800863">(314) 780-0863</a> · <a href="mailto:cpcrimescene@gmail.com">cpcrimescene@gmail.com</a></p>
+    </div>
+  </footer>
+  <script src="/assets/js/contact.js"></script>
+</body>
+</html>
